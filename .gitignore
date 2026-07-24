@@ -1,0 +1,9 @@
+﻿*.o
+*.obj
+*.exe
+*.dll
+*.lib
+build/
+out/
+.vs/
+third_party/cef/
